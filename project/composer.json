@@ -1,0 +1,10 @@
+{
+    "name": "laravel/laravel",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Core\\": "core/"
+        }
+    },
+    "require": {}
+}
